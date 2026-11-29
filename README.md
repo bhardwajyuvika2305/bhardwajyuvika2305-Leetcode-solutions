@@ -100,6 +100,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 81 | LC 207: Course Schedule | Medium | C++ | [✅ Code](./c++/0081_Course_Schedule.cpp)  |
 | 82 | LC 262: Trips and Users | Hard | C++ | [✅ Code](./c++/0082_Trips_And_Users.cpp)  |
 | 83 | LC 130: Sorrounded Regions | Medium | C++ | [✅ Code](./c++/0083_Sorrounded_Regions.cpp)  |
+| 84 | LC 96: Unique Search Binary Trees | Medium | C++ | [✅ Code](./c++/0084_Unique_Search_Binary_Trees.cpp)  |
 
 ## 📂 Repository Structure
 
