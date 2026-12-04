@@ -102,6 +102,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 83 | LC 130: Sorrounded Regions | Medium | C++ | [✅ Code](./c++/0083_Sorrounded_Regions.cpp)  |
 | 84 | LC 96: Unique Search Binary Trees | Medium | C++ | [✅ Code](./c++/0084_Unique_Search_Binary_Trees.cpp)  |
 | 85 | LC 141: Linked List Cycle | Easy | C++ | [✅ Code](./c++/0085_Linked_List_Cycle.cpp)  |
+| 86 | LC 218: The Skyline Problem | Hard | C++ | [✅ Code](./c++/0086_The_Skyline_Problem.cpp)  |
 
 ## 📂 Repository Structure
 
