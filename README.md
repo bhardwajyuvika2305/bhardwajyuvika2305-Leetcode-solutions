@@ -106,6 +106,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 87 | LC 61: Rotate List | Medium | C++ | [✅ Code](./c++/0087_Rotate_List.cpp)  |
 | 88 | LC 72: Edit Distance | Medium | C++ | [✅ Code](./c++/0088_Edit_Distance.cpp)  |
 | 89 | LC 164: Maximum Gap | Medium | C++ | [✅ Code](./c++/0089_Maximum_Gap.cpp)  |
+| 90 | LC 194: Transpose File | Medium | C++ | [✅ Code](./c++/0090_Transpose_File.cpp)  |
 
 ## 📂 Repository Structure
 
