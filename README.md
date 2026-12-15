@@ -107,7 +107,8 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 88 | LC 72: Edit Distance | Medium | C++ | [✅ Code](./c++/0088_Edit_Distance.cpp)  |
 | 89 | LC 164: Maximum Gap | Medium | C++ | [✅ Code](./c++/0089_Maximum_Gap.cpp)  |
 | 90 | LC 194: Transpose File | Medium | C++ | [✅ Code](./c++/0090_Transpose_File.cpp)  |
-| 90 | LC 1023: Camelcase Matching | Medium | C++ | [✅ Code](./c++/0091_Camelcase_Matching.cpp)  |
+| 91 | LC 1023: Camelcase Matching | Medium | C++ | [✅ Code](./c++/0091_Camelcase_Matching.cpp)  |
+| 92 | LC 198: House Robber | Medium | C++ | [✅ Code](./c++/0092_House_Robber.cpp)  |
 
 ## 📂 Repository Structure
 
