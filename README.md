@@ -110,6 +110,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 91 | LC 1023: Camelcase Matching | Medium | C++ | [✅ Code](./c++/0091_Camelcase_Matching.cpp)  |
 | 92 | LC 198: House Robber | Medium | C++ | [✅ Code](./c++/0092_House_Robber.cpp)  |
 | 93 | LC 100: Same Tree | Easy | C++ | [✅ Code](./c++/0093_Same_Tree.cpp)  |
+| 94 | LC 78: Subsets | Medium | C++ | [✅ Code](./c++/0094_Subsets.cpp)  |
 
 ## 📂 Repository Structure
 
