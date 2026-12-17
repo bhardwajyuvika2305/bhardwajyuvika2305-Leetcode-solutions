@@ -109,6 +109,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 90 | LC 194: Transpose File | Medium | C++ | [✅ Code](./c++/0090_Transpose_File.cpp)  |
 | 91 | LC 1023: Camelcase Matching | Medium | C++ | [✅ Code](./c++/0091_Camelcase_Matching.cpp)  |
 | 92 | LC 198: House Robber | Medium | C++ | [✅ Code](./c++/0092_House_Robber.cpp)  |
+| 93 | LC 100: Same Tree | Easy | C++ | [✅ Code](./c++/0093_Same_Tree.cpp)  |
 
 ## 📂 Repository Structure
 
