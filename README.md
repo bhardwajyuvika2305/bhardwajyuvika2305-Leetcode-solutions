@@ -111,6 +111,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 92 | LC 198: House Robber | Medium | C++ | [✅ Code](./c++/0092_House_Robber.cpp)  |
 | 93 | LC 100: Same Tree | Easy | C++ | [✅ Code](./c++/0093_Same_Tree.cpp)  |
 | 94 | LC 78: Subsets | Medium | C++ | [✅ Code](./c++/0094_Subsets.cpp)  |
+| 95 | LC 147: Insertion Sort List | Medium | C++ | [✅ Code](./c++/0095_Insertion_Sort_List.cpp)  |
 
 ## 📂 Repository Structure
 
