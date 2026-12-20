@@ -113,10 +113,10 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 94 | LC 78: Subsets | Medium | C++ | [✅ Code](./c++/0094_Subsets.cpp)  |
 | 95 | LC 147: Insertion Sort List | Medium | C++ | [✅ Code](./c++/0095_Insertion_Sort_List.cpp)  |
 | 96 | LC 155: Min Stack | Medium | C++ | [✅ Code](./c++/0096_Min_Stack.cpp)  |
+| 97 | LC 129: Sum Root To Leaf Numbers | Medium | C++ | [✅ Code](./c++/0097_Sum_Root_To_Leaf_Numbers.cpp)  |
 
 ## 📂 Repository Structure
 
-```
 leetcode-solutions/
 │
 ├── Python/
