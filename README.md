@@ -114,6 +114,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 95 | LC 147: Insertion Sort List | Medium | C++ | [✅ Code](./c++/0095_Insertion_Sort_List.cpp)  |
 | 96 | LC 155: Min Stack | Medium | C++ | [✅ Code](./c++/0096_Min_Stack.cpp)  |
 | 97 | LC 129: Sum Root To Leaf Numbers | Medium | C++ | [✅ Code](./c++/0097_Sum_Root_To_Leaf_Numbers.cpp)  |
+| 98 | LC 104: Maximum Depth Of Binary Tree | Easy | C++ | [✅ Code](./c++/0098_Maximum_depth_Of_Binary_Tree.cpp)  |
 
 ## 📂 Repository Structure
 
