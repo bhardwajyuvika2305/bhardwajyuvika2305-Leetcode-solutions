@@ -116,6 +116,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 97 | LC 129: Sum Root To Leaf Numbers | Medium | C++ | [✅ Code](./c++/0097_Sum_Root_To_Leaf_Numbers.cpp)  |
 | 98 | LC 104: Maximum Depth Of Binary Tree | Easy | C++ | [✅ Code](./c++/0098_Maximum_depth_Of_Binary_Tree.cpp)  |
 | 99 | LC 168: Excel Sheet Column Title | Easy | C++ | [✅ Code](./c++/0099_Excel_Sheet_Column_Title.cpp)  |
+| 100 | LC 146: LRU Cache | Medium | C++ | [✅ Code](./c++/0100_LRU_Cache.cpp)  |
 
 ## 📂 Repository Structure
 
