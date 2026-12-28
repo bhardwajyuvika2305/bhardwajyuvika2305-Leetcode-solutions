@@ -118,6 +118,7 @@ Welcome to my LeetCode journey! This repository contains my daily solutions to L
 | 99 | LC 168: Excel Sheet Column Title | Easy | C++ | [✅ Code](./c++/0099_Excel_Sheet_Column_Title.cpp)  |
 | 100 | LC 146: LRU Cache | Medium | C++ | [✅ Code](./c++/0100_LRU_Cache.cpp)  |
 | 101 | LC 197: Rising Temperature | Easy | C++ | [✅ Code](./c++/0101_Rising_Temperature.cpp)  |
+| 102 | LC 180: Consecutive Numbers| Medium | C++ | [✅ Code](./c++/0102_Consecutive_Numbers.cpp)  |
 
 ## 📂 Repository Structure
 
